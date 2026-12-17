@@ -1,0 +1,48 @@
+{
+  "lang": "ar",
+  "status": "ready",
+  "reciter_name": "arabic",
+  "revelation": {
+    "meccan": "مكية",
+    "medinan": "مدنية"
+  },
+  "title": [
+    "سورة {name_ar} ({n}) | {reciter} | القرآن الكريم",
+    "سورة {name_ar} ({n}) | {reciter_short} | القرآن الكريم",
+    "سورة {name_ar} ({n}) | {reciter_short}"
+  ],
+  "description": [
+    "سورة {name_ar} ({name}) – {meaning} · بصوت القارئ {reciter}",
+    "السورة {n} من 114 · {ayahs} آية · {revelation} · الجزء {juz}",
+    "",
+    "النص العربي، آية بآية، بصوت القارئ {reciter}.",
+    "",
+    "المصادر والحقوق",
+    "التلاوة: {reciter} (الصوت والطوابع الزمنية للآيات عبر quran.com / quranicaudio.com)",
+    "النص العربي: مشروع تنزيل (tanzil.net)، رسم عثماني",
+    "الخطوط: Scheherazade New (SIL) و Crimson Text، رخصة SIL Open Font License",
+    "",
+    "#القرآن #القرآن_الكريم #سورة{hash_surah} #{hash_reciter} #تلاوة"
+  ],
+  "tags": [
+    "القرآن الكريم",
+    "القرآن",
+    "تلاوة",
+    "Hifz",
+    "سورة {name_ar}",
+    "{name}",
+    "{name_ar}",
+    "{reciter}",
+    "{reciter_short}"
+  ],
+  "playlists": {
+    "all": {
+      "title": "القرآن الكريم كاملاً | {reciter}",
+      "description": "جميع سور القرآن الكريم الـ114 بصوت القارئ {reciter}، بترتيب المصحف."
+    },
+    "juz": {
+      "title": "الجزء {juz_label} | {reciter}",
+      "description": "سور الجزء {juz_label} من القرآن الكريم بصوت القارئ {reciter}."
+    }
+  }
+}

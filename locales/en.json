@@ -1,0 +1,60 @@
+{
+  "lang": "en",
+  "status": "draft",
+  "note": "First draft. The translation credit line is missing until the English translation used in the videos is confirmed.",
+  "reciter_name": "latin",
+  "revelation": {
+    "meccan": "Meccan",
+    "medinan": "Medinan"
+  },
+  "title": [
+    "Surah {name} ({n}) – {meaning} | {reciter_short} | Quran with English Translation",
+    "Surah {name} ({n}) – {meaning} | {reciter_short} | Quran English",
+    "Surah {name} ({n}) | {reciter_short} | Quran with English Translation",
+    "Surah {name} ({n}) | {reciter_short}"
+  ],
+  "description": [
+    "Surah {name} ({name_ar}) – “{meaning}” · Recited by {reciter}",
+    "Surah {n} of 114 · {ayahs} verses · {revelation} · Juz {juz}",
+    "",
+    "Arabic text with English translation, verse by verse, recited by {reciter}.",
+    "",
+    "How this video helps you memorise (Hifz):",
+    "• The current verse is shown large in the centre.",
+    "• Below it, the next verse appears smaller, so you can read ahead and prepare for the transition.",
+    "• Above it, the previous verse stays visible in case you lose your place.",
+    "Tip: Listen to the surah several times, recite quietly along, then cover the next verse to test yourself.",
+    "",
+    "Sources & credits",
+    "Recitation: {reciter} (audio and verse timestamps via quran.com / quranicaudio.com)",
+    "Arabic text: Tanzil Project (tanzil.net), Uthmani script",
+    "Fonts: Scheherazade New (SIL) and Crimson Text, SIL Open Font License",
+    "",
+    "The translation conveys the meaning of the Qur'an and does not replace the original Arabic text.",
+    "",
+    "#Quran #Surah{hash_surah} #{hash_reciter} #QuranEnglish #Hifz"
+  ],
+  "tags": [
+    "Quran",
+    "Holy Quran",
+    "Quran English",
+    "Quran with English translation",
+    "Hifz",
+    "Surah {name}",
+    "{name}",
+    "{name_ar}",
+    "{reciter}",
+    "{reciter_short}",
+    "القرآن الكريم"
+  ],
+  "playlists": {
+    "all": {
+      "title": "The Complete Quran | {reciter_short} | English Translation",
+      "description": "All 114 surahs recited by {reciter}, with English translation, in the order of the Qur'an."
+    },
+    "juz": {
+      "title": "Juz {juz_label} | {reciter_short} | Quran English",
+      "description": "The surahs of Juz {juz_label}, recited by {reciter}, with English translation."
+    }
+  }
+}

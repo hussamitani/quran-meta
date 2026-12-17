@@ -1,0 +1,80 @@
+[
+  {
+    "key": "DE",
+    "handle": "@QuranForYouTubeGermany",
+    "lang": "de",
+    "default_reciter": "afasy",
+    "publish_hour": 17,
+    "first_publish_day": "2026-12-17",
+    "timezone": "Europe/Berlin",
+    "category_id": "27",
+    "audio_language": "ar",
+    "max_release_writes_per_run": 1,
+    "playlist_writes_per_night": 6
+  },
+  {
+    "key": "AR",
+    "handle": "@QuranForYouTubeArabia",
+    "lang": "ar",
+    "default_reciter": "afasy",
+    "publish_hour": 17,
+    "first_publish_day": "2026-12-17",
+    "timezone": "Europe/Berlin",
+    "category_id": "27",
+    "audio_language": "ar",
+    "max_release_writes_per_run": 1,
+    "playlist_writes_per_night": 6
+  },
+  {
+    "key": "EN",
+    "handle": "@QuranVideosForYouTube",
+    "lang": "en",
+    "default_reciter": "afasy",
+    "publish_hour": 17,
+    "first_publish_day": "2026-12-17",
+    "timezone": "Europe/Berlin",
+    "category_id": "27",
+    "audio_language": "ar",
+    "max_release_writes_per_run": 1,
+    "playlist_writes_per_night": 6
+  },
+  {
+    "key": "ID",
+    "handle": "@QuranForYouTubeIndonesia",
+    "lang": "id",
+    "default_reciter": "afasy",
+    "publish_hour": 17,
+    "first_publish_day": "2026-12-17",
+    "timezone": "Europe/Berlin",
+    "category_id": "27",
+    "audio_language": "ar",
+    "max_release_writes_per_run": 1,
+    "playlist_writes_per_night": 6
+  },
+  {
+    "key": "IN",
+    "handle": "@QuranForYouTubeIndia",
+    "lang": "hi",
+    "default_reciter": "afasy",
+    "publish_hour": 17,
+    "first_publish_day": "2026-12-17",
+    "timezone": "Europe/Berlin",
+    "category_id": "27",
+    "audio_language": "ar",
+    "max_release_writes_per_run": 1,
+    "playlist_writes_per_night": 6
+  },
+  {
+    "key": "PK",
+    "handle": "@QuranForYouTubePakistan",
+    "lang": "ur",
+    "default_reciter": "afasy",
+    "publish_hour": 17,
+    "first_publish_day": "2026-12-17",
+    "timezone": "Europe/Berlin",
+    "category_id": "27",
+    "audio_language": "ar",
+    "max_release_writes_per_run": 1,
+    "playlist_writes_per_night": 6
+  }
+]

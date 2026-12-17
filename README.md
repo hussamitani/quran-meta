@@ -8,7 +8,7 @@ Reference data for the Quran YouTube channels. The n8n workflows read these file
 |---|---|
 | `surahs.json` | The 114 surahs: Latin and Arabic name, verse count, revelation, Juz, publishing rank, and the meaning per language |
 | `reciters.json` | The reciters, in match order: key, title pattern, Latin full and short name, Arabic name |
-| `channels.json` | The six channels: handle, language, default reciter, publish hour, first publish day |
+| `channels.json` | The six channels: handle, language, default reciter, publish hour, first publish day, and how many YouTube writes each run may use (`max_release_writes_per_run`, `playlist_writes_per_night`), to stay inside the shared API quota |
 | `locales/<lang>.json` | Per language: video title candidates, description lines, tags, revelation words, playlist titles. `status` is `ready`, `draft` or `todo` |
 
 ### Reciters
