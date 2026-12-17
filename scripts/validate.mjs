@@ -36,7 +36,7 @@ const checkText = (where, t) => {
 };
 
 for (const c of channels) {
-  for (const k of ['key', 'handle', 'lang', 'default_reciter', 'publish_hour', 'first_publish_day']) if (c[k] === undefined) fail(`channel ${c.key || '?'}: missing ${k}`);
+  for (const k of ['key', 'handle', 'lang', 'default_reciter', 'publish_hour', 'first_publish_day', 'max_release_writes_per_run', 'playlist_writes_per_night']) if (c[k] === undefined) fail(`channel ${c.key || '?'}: missing ${k}`);
   if (!keys.has(c.default_reciter)) fail(`channel ${c.key}: default_reciter ${c.default_reciter} is not in reciters.json`);
   const file = `locales/${c.lang}.json`;
   if (!existsSync(join(root, file))) { fail(`channel ${c.key}: ${file} is missing`); continue; }
