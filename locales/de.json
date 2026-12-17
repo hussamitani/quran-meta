@@ -1,0 +1,61 @@
+{
+  "lang": "de",
+  "status": "ready",
+  "reciter_name": "latin",
+  "revelation": {
+    "meccan": "mekkanisch",
+    "medinan": "medinensisch"
+  },
+  "title": [
+    "Sure {name} ({n}) – {meaning} | {reciter_short} | Quran mit deutscher Übersetzung",
+    "Sure {name} ({n}) – {meaning} | {reciter_short} | Quran Deutsch",
+    "Sure {name} ({n}) | {reciter_short} | Quran mit deutscher Übersetzung",
+    "Sure {name} ({n}) | {reciter_short}"
+  ],
+  "description": [
+    "Sure {name} ({name_ar}) – „{meaning}“ · Rezitation: {reciter}",
+    "Sure {n} von 114 · {ayahs} Verse · {revelation} · Juz {juz}",
+    "",
+    "Arabischer Text mit deutscher Übersetzung, Vers für Vers zur Rezitation von {reciter}.",
+    "",
+    "So hilft dir das Video beim Auswendiglernen (Hifz):",
+    "• Der aktuelle Vers steht groß in der Mitte.",
+    "• Darunter siehst du kleiner den nächsten Vers – so kannst du vorauslesen und dich auf den Übergang einstellen.",
+    "• Darüber bleibt der vorherige Vers stehen, falls du kurz den Anschluss verloren hast.",
+    "Tipp: Hör die Sure mehrmals mit, sprich leise mit und decke dann den nächsten Vers ab, um dich selbst zu prüfen.",
+    "",
+    "Quellen & Credits",
+    "Rezitation: {reciter} (Audio und Vers-Zeitstempel über quran.com / quranicaudio.com)",
+    "Arabischer Text: Tanzil Project (tanzil.net), Uthmani-Schrift",
+    "Deutsche Übersetzung: A. S. F. Bubenheim & N. Elyas, „Der edle Qur'an und die Übersetzung seiner Bedeutungen in die deutsche Sprache“ (König-Fahd-Komplex)",
+    "Schriften: Scheherazade New (SIL) und Crimson Text, SIL Open Font License",
+    "",
+    "Die Übersetzung gibt die Bedeutung des Qur'an sinngemäß wieder und ersetzt nicht den arabischen Originaltext.",
+    "",
+    "#Quran #Koran #Sure{hash_surah} #{hash_reciter} #QuranDeutsch #Hifz"
+  ],
+  "tags": [
+    "Quran",
+    "Koran",
+    "Quran Deutsch",
+    "Quran mit deutscher Übersetzung",
+    "Koran deutsche Übersetzung",
+    "Hifz",
+    "Sure {name}",
+    "{name}",
+    "{name_ar}",
+    "{reciter}",
+    "{reciter_short}",
+    "القرآن الكريم"
+  ],
+  "playlists": {
+    "all": {
+      "title": "Der komplette Quran | {reciter_short} | Deutsche Übersetzung",
+      "description": "Alle 114 Suren, rezitiert von {reciter}, mit deutscher Übersetzung – in der Reihenfolge des Qur'an."
+    },
+    "juz": {
+      "title": "Juz {juz_label} | {reciter_short} | Quran Deutsch",
+      "description": "Die Suren aus Juz {juz_label}, rezitiert von {reciter}, mit deutscher Übersetzung."
+    }
+  }
+}

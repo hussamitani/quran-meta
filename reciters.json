@@ -1,0 +1,114 @@
+[
+  {
+    "key": "abdul-basit-mujawwad",
+    "pattern": "abdul ?bas[ie]t.*mujawwad|mujawwad.*abdul ?bas",
+    "flags": "",
+    "latin_full": "Abdul Basit Abdus Samad (Mujawwad)",
+    "latin_short": "Abdul Basit (Mujawwad)",
+    "arabic": "عبد الباسط عبد الصمد (مجود)"
+  },
+  {
+    "key": "abdul-basit",
+    "pattern": "abdul ?bas[ie]t|abdulbaset|abdelbasset",
+    "flags": "",
+    "latin_full": "Abdul Basit Abdus Samad",
+    "latin_short": "Abdul Basit",
+    "arabic": "عبد الباسط عبد الصمد"
+  },
+  {
+    "key": "sudais",
+    "pattern": "sudais",
+    "flags": "",
+    "latin_full": "Abdul Rahman al-Sudais",
+    "latin_short": "Abdul Rahman al-Sudais",
+    "arabic": "عبد الرحمن السديس"
+  },
+  {
+    "key": "shatri",
+    "pattern": "shaatree|shatri|shatiri",
+    "flags": "",
+    "latin_full": "Abu Bakr ash-Shatri",
+    "latin_short": "Abu Bakr ash-Shatri",
+    "arabic": "أبو بكر الشاطري"
+  },
+  {
+    "key": "rifai",
+    "pattern": "rifa[iy]|ar.?rifai",
+    "flags": "",
+    "latin_full": "Hani ar-Rifai",
+    "latin_short": "Hani ar-Rifai",
+    "arabic": "هاني الرفاعي"
+  },
+  {
+    "key": "tunaiji",
+    "pattern": "tunaij[iy]|tunaiji",
+    "flags": "",
+    "latin_full": "Khalifah al-Tunaiji",
+    "latin_short": "Khalifah al-Tunaiji",
+    "arabic": "خليفة التونجي"
+  },
+  {
+    "key": "husary-muallim",
+    "pattern": "husa?r[iy].*muallim|muallim.*husa?r",
+    "flags": "",
+    "latin_full": "Mahmoud Khalil al-Husary (Muallim)",
+    "latin_short": "Mahmoud al-Husary (Muallim)",
+    "arabic": "محمود خليل الحصري (معلم)"
+  },
+  {
+    "key": "husary",
+    "pattern": "husa?r[iy]|hussary",
+    "flags": "",
+    "latin_full": "Mahmoud Khalil al-Husary",
+    "latin_short": "Mahmoud al-Husary",
+    "arabic": "محمود خليل الحصري"
+  },
+  {
+    "key": "afasy",
+    "pattern": "afas[iy]",
+    "flags": "",
+    "latin_full": "Mishari Rashid al-Afasy",
+    "latin_short": "Mishari al-Afasy",
+    "arabic": "مشاري راشد العفاسي"
+  },
+  {
+    "key": "minshawi",
+    "pattern": "minshaw[iy]",
+    "flags": "",
+    "latin_full": "Mohamed Siddiq al-Minshawi",
+    "latin_short": "Siddiq al-Minshawi",
+    "arabic": "محمد صديق المنشاوي"
+  },
+  {
+    "key": "shuraim",
+    "pattern": "shuraim|shuraym",
+    "flags": "",
+    "latin_full": "Sa'ud ash-Shuraim",
+    "latin_short": "Sa'ud ash-Shuraim",
+    "arabic": "سعود الشريم"
+  },
+  {
+    "key": "dosari",
+    "pattern": "dossar[iy]|dosari|dussar",
+    "flags": "",
+    "latin_full": "Yasser al-Dosari",
+    "latin_short": "Yasser al-Dosari",
+    "arabic": "ياسر الدوسري"
+  },
+  {
+    "key": "ghamdi",
+    "pattern": "ghamd[iy]",
+    "flags": "",
+    "latin_full": "Sa'ad al-Ghamdi",
+    "latin_short": "Sa'ad al-Ghamdi",
+    "arabic": "سعد الغامدي"
+  },
+  {
+    "key": "muaiqly",
+    "pattern": "muaiqly|muaiqli|maher",
+    "flags": "",
+    "latin_full": "Maher al-Muaiqly",
+    "latin_short": "Maher al-Muaiqly",
+    "arabic": "ماهر المعيقلي"
+  }
+]
